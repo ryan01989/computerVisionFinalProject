@@ -1,0 +1,147 @@
+{
+  "feature_definition": "normalized central moments, orders 2 and 3, MHI intensity / 255",
+  "preprocessing": "original signed positive differencing; all development and test MHIs regenerated",
+  "selected_alpha": 0.6,
+  "development_loo": [
+    {
+      "alpha": 0.01,
+      "loo_accuracy": 0.5333333333333333
+    },
+    {
+      "alpha": 0.1,
+      "loo_accuracy": 0.6
+    },
+    {
+      "alpha": 0.3,
+      "loo_accuracy": 0.7333333333333333
+    },
+    {
+      "alpha": 0.6,
+      "loo_accuracy": 0.7333333333333333
+    },
+    {
+      "alpha": 1.0,
+      "loo_accuracy": 0.6
+    }
+  ],
+  "folder_label_test": {
+    "n_clips": 19,
+    "accuracy": 0.8947368421052632,
+    "macro_recall": 0.8666666666666666,
+    "per_class_recall": {
+      "push": 1.0,
+      "swipe_down": 1.0,
+      "swipe_left": 1.0,
+      "swipe_right": 1.0,
+      "swipe_up": 0.3333333333333333
+    },
+    "per_class_support": {
+      "push": 3,
+      "swipe_down": 3,
+      "swipe_left": 8,
+      "swipe_right": 2,
+      "swipe_up": 3
+    },
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "excluding_known_label_mismatch": {
+    "n_clips": 18,
+    "accuracy": 0.9444444444444444,
+    "macro_recall": 0.9,
+    "per_class_recall": {
+      "push": 1.0,
+      "swipe_down": 1.0,
+      "swipe_left": 1.0,
+      "swipe_right": 1.0,
+      "swipe_up": 0.5
+    },
+    "per_class_support": {
+      "push": 3,
+      "swipe_down": 3,
+      "swipe_left": 8,
+      "swipe_right": 2,
+      "swipe_up": 2
+    },
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "mean_clip_processing_seconds": 0.377113640253236,
+  "limitations": [
+    "Only 3 development clips per class",
+    "One unresolved label mismatch",
+    "Isolated clips, not continuous detection",
+    "No no-gesture evaluation",
+    "No independent final combined recording supplied"
+  ]
+}
